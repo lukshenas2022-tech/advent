@@ -1,0 +1,10 @@
+<!-- Вставьте в HTML-блок. Сначала замените ВАШ_HTTPS_АДРЕС. -->
+<button id="winter-launch" aria-label="Открыть новогоднее предсказание" style="position:fixed;right:20px;bottom:20px;z-index:9999;background:#67243c;color:#e5c789;border:1px solid #e5c789;border-radius:12px;padding:12px 20px;font-size:30px;cursor:pointer">✉</button>
+<dialog id="winter-dialog" style="padding:0;border:1px solid #e5c789;border-radius:18px;background:#300e1b;width:min(760px,94vw);max-width:94vw;max-height:92dvh;color:#faf0d9">
+<form method="dialog" style="text-align:right;padding:8px"><button aria-label="Закрыть окно" style="background:transparent;color:#e5c789;border:0;font-size:24px;padding:8px;cursor:pointer">×</button></form>
+<iframe data-src="ВАШ_HTTPS_АДРЕС" title="Новогоднее предсказание" style="width:100%;height:760px;border:0;display:block"></iframe>
+<p style="text-align:center;padding:12px"><a href="ВАШ_HTTPS_АДРЕС" target="_blank" rel="noopener" style="color:#e5c789">Открыть в отдельном окне</a></p>
+</dialog>
+<script>
+(()=>{const b=document.getElementById('winter-launch'),d=document.getElementById('winter-dialog');b.addEventListener('click',()=>{const f=d.querySelector('iframe');if(!f.src)f.src=f.dataset.src;d.showModal()});d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}})})();
+</script>
