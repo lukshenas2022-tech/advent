@@ -14,3 +14,10 @@
 @media(max-width:600px){.botanical{width:125px;height:105px;bottom:0}.left{left:-8px}.right{right:-8px}.fir-top{inset:4px 13% 22%}}
 .stage{height:320px;transition:height .6s ease}.stage.opened{height:435px}
 @media(max-width:600px){.stage{height:285px}.stage.opened{height:405px}}@media(max-width:350px){.stage{height:275px}.stage.opened{height:395px}}
+/* Уменьшаем отступ над закрытым конвертом на телефонах */
+@media (max-width: 600px) {
+  .stage:not(.opened) {
+    height: calc((100vw - 40px) / 2.05 + 45px);
+    margin-top: 0;
+  }
+}
